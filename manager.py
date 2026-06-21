@@ -1,5 +1,5 @@
 """
-manager.py - Business logic for managing tasks
+manager.py - Business logic for managing task
 """
 
 from models import Task
